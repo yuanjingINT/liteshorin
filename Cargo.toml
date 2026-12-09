@@ -1,0 +1,12 @@
+[package]
+name = "shorin-tui"
+version = "0.1.0"
+edition = "2021"
+description = "记录 SHORiN-KiWATA 对 Linux 中文社区的功绩 · TUI"
+
+[dependencies]
+ratatui = "0.30.2"
+reqwest = { version = "0.12", features = ["blocking", "json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4" }
