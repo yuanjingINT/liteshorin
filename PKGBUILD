@@ -1,7 +1,7 @@
 # Maintainer: yuanjingINT <yuanjingINT@users.noreply.github.com>
 pkgname=liteshorin
 pkgver=0.1.0
-pkgrel=1
+pkgrel=2
 pkgdesc="TUI 记录 SHORiN-KiWATA 对 Linux 中文社区的功绩：GitHub 贡献日历 + 项目动态 + 3D 名字动画"
 arch=('x86_64')
 url="https://github.com/yuanjingINT/shorin-tui"
